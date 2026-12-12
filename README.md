@@ -1,4 +1,4 @@
-# My website make by open page website
+# My website make by one page website
 First one page website make by Vite. Make with:
 - Vite one page.
 - Stylesheet in /src/App.css.
