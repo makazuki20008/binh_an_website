@@ -4,7 +4,7 @@ First one page website make by Vite. Make with:
 - Stylesheet in /src/App.css.
 - Index in /src/App.jsx.
 
-Internal image link in /public/images : /images/1796957160371-bdaca3cc484f4fc382af8976f1db383a.png
+Internal image link in /public/images : "/images/1796957160371-bdaca3cc484f4fc382af8976f1db383a.png"
 
 Run code:
 - git clone https://github.com/makazuki20008/binh_an_website/
