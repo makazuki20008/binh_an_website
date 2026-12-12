@@ -1,0 +1,27 @@
+import { useEffect, useRef, useState } from 'react'
+import './App.css'
+
+function Slide() {
+return(
+   <img class="slide" src="/images/1796957160371-bdaca3cc484f4fc382af8976f1db383a.png" alt="Tranh thuy mac" />
+)
+}
+
+function Menu() {
+return(
+   <ol class="menu">
+      <li>Trang chu</li>
+      <li>Lien he</li>
+      <li>Thong tin</li>
+   </ol>
+)
+}
+
+export default function App() {
+  return (
+    <main className="home">
+      <Menu />
+      <Slide />
+    </main>
+  )
+}

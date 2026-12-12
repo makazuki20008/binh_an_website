@@ -1,0 +1,7 @@
+body { margin: 0; background: #0f172a; color: #e2e8f0; font-family: system-ui, sans-serif; }
+.home { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; padding: 16px; min-height: 100vh; box-sizing: border-box; }
+.card { background: #1e293b; border-radius: 16px; padding: 16px; }
+@media (max-width: 700px) { .home { grid-template-columns: 1fr; } }
+.menu { float: left; }
+.menu li { color: white; list-style-type: none; background-color: blue; width: 115px; float: left; margin-left: 6px; margin-bottom: 6px; text-align: center; padding-top: 10px; padding-bottom: 10px; float: left; }
+img.slide { width: 321px; float: left; }
