@@ -4,8 +4,8 @@ import './App.css'
 function Slide() {
 return(
    <div>
-   <img class="slide" src="https://i.imgur.com/Zqo80xK.jpeg" alt="Tranh thuy mac" />
-   <figcaption>Tranh thuy mac duoc tao boi SI</figcaption>
+      <img class="slide" src="https://i.imgur.com/Zqo80xK.jpeg" alt="Tranh thuy mac" />
+      <figcaption>Tranh thuy mac duoc tao boi SI</figcaption>
    </div>
 )
 }
