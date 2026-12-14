@@ -36,7 +36,7 @@ return(
 function App() {
   const [show, setShow] = useState(false);
   return (
-     <main className="home">
+     <>
       <Menu />
       <button onClick={() => setShow(!show)}>
         {show ? 'Remove' : 'Show'}
@@ -45,7 +45,7 @@ function App() {
       {show && <Welcome />}
       <Slide />
       <h1 class="first-title">Tieu de</h1>
-    </main>
+    </>
   );
 }
 
