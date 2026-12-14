@@ -44,7 +44,6 @@ function App() {
       <hr />
       {show && <Welcome />}
       <Slide />
-      <h1 class="first-title">Tieu de</h1>
     </>
   );
 }
