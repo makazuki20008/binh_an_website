@@ -16,3 +16,17 @@ figcaption {
   font-size: 8px;
   text-align: left;
 }
+
+h1 {
+  background:
+    radial-gradient(circle, #6255ed, transparent >
+    linear-gradient(110deg, #f43f70, #a348c4, #f4>
+
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+hr {
+  width: 100%;
+}
