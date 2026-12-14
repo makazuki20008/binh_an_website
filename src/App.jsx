@@ -1,5 +1,18 @@
-import { useEffect, useRef, useState } from 'react'
+import { useState, useEffect, useRef } from 'react';
+import { useFadeIn } from './useFadeIn.js';
 import './App.css'
+
+function Welcome() {
+  const ref = useRef(null);
+
+  useFadeIn(ref, 1000);
+
+  return (
+    <h1 className="welcome" ref={ref}>
+      Welcome
+    </h1>
+  );
+}
 
 function Slide() {
 return(
@@ -20,13 +33,20 @@ return(
 )
 }
 
-export default function App() {
+function App() {
+  const [show, setShow] = useState(false);
   return (
-    <main className="home">
+     <main className="home">
       <Menu />
+      <button onClick={() => setShow(!show)}>
+        {show ? 'Remove' : 'Show'}
+      </button>
+      <hr />
+      {show && <Welcome />}
       <Slide />
-       <p><i>14122026</i></p>
       <h1 class="first-title">Tieu de</h1>
     </main>
-  )
+  );
 }
+
+export default App;
