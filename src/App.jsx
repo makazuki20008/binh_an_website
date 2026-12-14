@@ -16,9 +16,8 @@ function Welcome() {
 
 function Slide() {
 return(
-   <div>
+   <div class="images-box">
       <img class="slide" src="https://i.imgur.com/Zqo80xK.jpeg" alt="Tranh thuy mac" />
-      <br />
       <figcaption>Tranh thuy mac duoc tao boi SI</figcaption>
    </div>
 )
