@@ -5,3 +5,10 @@ body { margin: 0; background: #0f172a; color: #e2e8f0; font-family: system-ui, s
 .menu { float: left; }
 .menu li { color: white; list-style-type: none; background-color: blue; width: 115px; float: left; margin-left: 6px; margin-bottom: 6px; text-align: center; padding-top: 10px; padding-bottom: 10px; float: left; }
 img.slide { width: 321px; float: left; }
+.first-title {
+  background-color: blue;
+  text-align: left;
+  color: white;
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
