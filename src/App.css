@@ -12,3 +12,7 @@ img.slide { width: 321px; float: left; }
   padding-left: 20px;
   margin-bottom: 10px;
 }
+figcaption {
+  font-size: 8px;
+  text-align: left;
+}
