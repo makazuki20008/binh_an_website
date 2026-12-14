@@ -5,10 +5,7 @@ body { margin: 0; background: #0f172a; color: #e2e8f0; font-family: system-ui, s
 .menu { float: left; }
 .menu li { color: white; list-style-type: none; background-color: blue; width: 115px; float: left; margin-left: 6px; margin-bottom: 6px; text-align: center; padding-top: 10px; padding-bottom: 10px; float: left; }
 img.slide { width: 321px; float: left; }
-figcaption {
-  font-size: 8px;
-  text-align: left;
-}
+
 h1 {
   background:
     radial-gradient(circle, #6255ed, transparent 65%),
@@ -17,6 +14,26 @@ h1 {
   text-align: center;
   padding: 60px 20px;
 }
+
 hr {
   width: 100%;
+}
+
+.image-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image-box img {
+    max-width: 100%;
+}
+
+.image-box figcaption {
+    display: block;
+    width: 321px;
+    font-size: 8px;
+    text-align: left;
+    float: left;
+    top: 0px;
 }
