@@ -22,6 +22,7 @@ export default function App() {
     <main className="home">
       <Menu />
       <Slide />
+       <p><i>14122026</i></p>
     </main>
   )
 }
