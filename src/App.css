@@ -37,18 +37,3 @@ hr {
     float: left;
     top: 0px;
 }
-div > table > tbody > tr > td {
-    text-align: left;
-    vertical-align: top;
-}
-table {
-    border-collapse: collapse;
-    width: 100%;
-}
-th, td {
-    color: black;
-    background-color: white;
-    border: 1px solid black;
-    padding: 11px;
-    padding-top: 10px;
-}
