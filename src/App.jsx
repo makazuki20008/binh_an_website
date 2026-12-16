@@ -3,6 +3,54 @@ import { useFadeIn } from './useFadeIn.js';
 import * as XLSX from "xlsx";
 import './App.css'
 
+const sampleData = [
+  { id: 1, ten: "An", tuoi: 25, thanhPho: "Nha Trang" },
+  { id: 2, ten: "Bình", tuoi: 30, thanhPho: "Đà Nẵng", hoatDong: true },
+  { id: 3, ten: "Chi", tuoi: 28, kyNang: ["React", "Vue"] },
+];
+
+// Chuyển mọi kiểu giá trị thành chuỗi để render an toàn
+const formatValue = (value) => {
+  if (value === undefined || value === null) return "-";
+  if (typeof value === "object") return JSON.stringify(value);
+  return String(value);
+};
+
+//Hiển thị dữ liệu dạng bảng
+function JsonTable({ data = sampleData }) {
+  if (!data.length) return <p className="p-4">Không có dữ liệu.</p>;
+
+  // Gộp key của tất cả object, vì mỗi hàng có thể có field khác nhau
+  const columns = [...new Set(data.flatMap((row) => Object.keys(row)))];
+
+  return (
+    <div className="overflow-x-auto p-4">
+      <table className="min-w-full border border-gray-300 text-sm">
+        <thead className="bg-gray-100 text-gray-900">
+          <tr>
+            {columns.map((col) => (
+              <th key={col} className="border border-gray-300 px-3 py-2 text-left">
+                {col}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {data.map((row, index) => (
+            <tr key={row.id ?? index}>
+              {columns.map((col) => (
+                <td key={col} className="border border-gray-300 px-3 py-2">
+                  {formatValue(row[col])}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 function ExcelReader() {
   const [data, setData] = useState([]);
 
@@ -43,9 +91,7 @@ function ExcelReader() {
         onChange={handleFile}
       />
       <div class="json-of-excel">
-         <pre>
-           {JSON.stringify(data, null, 2)}
-         </pre>
+         <JsonTable data={data} />
       </div>
     </div>
   );
