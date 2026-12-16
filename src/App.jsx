@@ -90,9 +90,7 @@ function ExcelReader() {
         accept=".xlsx,.xls"
         onChange={handleFile}
       />
-      <div class="json-of-excel">
-         <JsonTable data={data} />
-      </div>
+      <JsonTable data={data} />
     </div>
   );
 }
