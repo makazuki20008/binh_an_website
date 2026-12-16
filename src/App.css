@@ -37,3 +37,14 @@ hr {
     float: left;
     top: 0px;
 }
+.json-of-excel {
+  width: "321px";
+  height: "300px";
+  overflow: "auto";
+  padding: "12px";
+  box-sizing: "border-box";
+  background: "#171923";
+  color: "#a6e3a1";
+  border-radius: "8px";
+  border: "1px solid #444";
+}
