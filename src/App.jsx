@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { useFadeIn } from './useFadeIn.js';
+import { ExcelReader } from './ExcelReader.jsx';
 import './App.css'
 
 function Welcome() {
@@ -44,6 +45,7 @@ function App() {
       <hr />
       {show && <Welcome />}
       <Slide />
+      <ExcelReader />
     </>
   );
 }
