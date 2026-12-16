@@ -18,7 +18,7 @@ const formatValue = (value) => {
 
 //Hiển thị dữ liệu dạng bảng
 function JsonTable({ data = sampleData }) {
-  if (!data.length) return (<p className="p-4">[]</p>);
+  if (!data.length) return <p className="p-4"></p>;
 
   // Gộp key của tất cả object, vì mỗi hàng có thể có field khác nhau
   const columns = [...new Set(data.flatMap((row) => Object.keys(row)))];
