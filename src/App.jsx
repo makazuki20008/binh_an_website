@@ -42,10 +42,11 @@ function ExcelReader() {
         accept=".xlsx,.xls"
         onChange={handleFile}
       />
-
-      <pre>
-        {JSON.stringify(data, null, 2)}
-      </pre>
+      <div class="json-of-excel">
+         <pre>
+           {JSON.stringify(data, null, 2)}
+         </pre>
+      </div>
     </div>
   );
 }
