@@ -37,7 +37,7 @@ jobs:
         run: npm ci
         
       - name: Install dependencies
-        run: npm xlsx
+        run: npm install xlsx
         
       - name: Build Vite
         run: npm run build
