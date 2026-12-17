@@ -84,7 +84,7 @@ function ExcelReader() {
 
   return (
     <div>
-      <p>Excel to json:</p>
+      <p>Excel view:</p>
       <input
         type="file"
         accept=".xlsx,.xls"
