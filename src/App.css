@@ -1,4 +1,8 @@
 body { margin: 0; background: #0f172a; color: #e2e8f0; font-family: system-ui, sans-serif; }
+@font-face {
+  font-family: Font1; /* set name */
+  src: url(/fonts/Kaiti.tff); /* url of the font */
+}
 .home { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; padding: 16px; min-height: 100vh; box-sizing: border-box; }
 .card { background: #1e293b; border-radius: 16px; padding: 16px; }
 @media (max-width: 700px) { .home { grid-template-columns: 1fr; } }
@@ -51,4 +55,5 @@ th, td {
     border: 1px solid black;
     padding: 11px;
     padding-top: 10px;
+    font-family: Font1;
 }
