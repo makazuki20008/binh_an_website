@@ -34,10 +34,11 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        run: |
-            npm ci
-            npm xlsx
-
+        run: npm ci
+        
+      - name: Install dependencies
+        run: npm xlsx
+        
       - name: Build Vite
         run: npm run build
 
